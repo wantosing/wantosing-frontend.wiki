@@ -1,4 +1,4 @@
-### List of features ที่คาดว่าจะมี
+### List of features ที่คาดว่าจะมี [MVP]
 
 - Login with streaming platforms (Spotify, YT Music, Apple Music)
 - Group people together in a room
